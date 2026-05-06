@@ -1,0 +1,38 @@
+# Development history — kept locally but not published
+scoring/archive/
+
+# Data — not committed (proprietary PitchBook data)
+out/
+raw/
+*.csv
+*.dta
+
+# Logs
+*.log
+*.txt
+!README*.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Ollama / local model artifacts
+*.gguf
